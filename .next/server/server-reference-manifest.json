@@ -1,0 +1,42 @@
+{
+  "node": {
+    "00d80d067b72285521f3d34d4cf44bce706d2598dc": {
+      "workers": {
+        "app/dashboard/page": {
+          "moduleId": 75300,
+          "async": false,
+          "exportedName": "logout",
+          "filename": "src/actions/auth.ts"
+        }
+      },
+      "filename": "src/actions/auth.ts",
+      "exportedName": "logout"
+    },
+    "6064ffa3fc7d25bbe116f166ddc4838e4f0ab0019c": {
+      "workers": {
+        "app/login/page": {
+          "moduleId": 3070,
+          "async": false,
+          "exportedName": "login",
+          "filename": "src/actions/auth.ts"
+        }
+      },
+      "filename": "src/actions/auth.ts",
+      "exportedName": "login"
+    },
+    "60cf70a58e496b7139b41896581986ffed1bc5c5a7": {
+      "workers": {
+        "app/signup/page": {
+          "moduleId": 43597,
+          "async": false,
+          "exportedName": "signup",
+          "filename": "src/actions/auth.ts"
+        }
+      },
+      "filename": "src/actions/auth.ts",
+      "exportedName": "signup"
+    }
+  },
+  "edge": {},
+  "encryptionKey": "MTmn11/Ymn2D03DYolIOGOyYN/EsEHy1ftTKM6PI9sI="
+}
